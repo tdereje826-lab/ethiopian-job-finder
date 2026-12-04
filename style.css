@@ -1,0 +1,285 @@
+
+/* ETHIOPIAN JOB FINDER - FINAL CSS */
+
+:root {
+    --primary: #12345a;
+    --green: #16a36a;
+    --light: #f4f7fb;
+    --white: #ffffff;
+    --dark: #263449;
+    --gray: #718096;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--light);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background: var(--white);
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+header h2 {
+    color: var(--primary);
+    font-size: 24px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--green);
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(135deg, #12345a, #176b58);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(28px, 5vw, 46px);
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* SEARCH */
+
+.search {
+    background: white;
+    max-width: 900px;
+    margin: auto;
+    padding: 12px;
+    border-radius: 12px;
+    display: flex;
+    gap: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.search input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #e3eaf2;
+    border-radius: 7px;
+    outline: none;
+}
+
+.search input:focus {
+    border-color: var(--green);
+}
+
+/* BUTTON */
+
+button {
+    background: var(--green);
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #108452;
+    transform: translateY(-2px);
+}
+
+/* JOBS */
+
+.jobs {
+    padding: 60px 7%;
+}
+
+.jobs h2 {
+    color: var(--primary);
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/* JOB CARD */
+
+.job-card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: 1px solid #e3eaf2;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.job-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+}
+
+.job-card h3 {
+    color: var(--primary);
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.job-card p {
+    color: var(--gray);
+    margin-bottom: 8px;
+}
+
+.job-card button {
+    margin-top: 12px;
+}
+
+/* ADMIN DASHBOARD */
+
+#jobForm input,
+#jobForm select,
+#jobForm textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+#jobForm textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#jobForm button {
+    width: 100%;
+}
+
+#adminJobs {
+    margin-top: 20px;
+}
+
+#jobList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+#jobList .job-card {
+    margin-bottom: 0;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .search {
+        flex-direction: column;
+    }
+
+    .search input,
+    .search button {
+        width: 100%;
+    }
+
+    .jobs {
+        padding: 40px 5%;
+    }
+
+    .jobs h2 {
+        font-size: 26px;
+    }
+
+    .job-card {
+        padding: 20px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+
+    header h2 {
+        font-size: 21px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .jobs h2 {
+        font-size: 23px;
+    }
+}
